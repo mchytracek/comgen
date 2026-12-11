@@ -47,6 +47,9 @@ Nach jedem Schreiben: `python3 tools/comic.py validate` – prüft Raster ↔ Pa
 - `cast`: wer im Bild ist. Bei mehr als einer Figur **`where`** angeben – sonst weiß der
   Figurentausch nicht, wen er ersetzen soll. Max. 2–3 Figuren pro Panel; Hintergrundpersonen
   nur im `prompt`. `action`/`expression`/`wear` überschreiben Pose, Mimik, Kleidung.
+  **Gehaltene Gegenstände in `action` nennen** („running and pulling the red suitcase“): Die
+  Vorlagen zeigen Figuren mit leeren Händen, und der Figurentausch lässt Koffer, Taschen,
+  Werkzeug sonst weg – ein allgemeiner „keep what they hold“-Satz im Prompt reicht nicht.
 - `seed`: optional (Default stabil aus der ID); neuer Seed = neues Bild.
 
 ## Blasen
